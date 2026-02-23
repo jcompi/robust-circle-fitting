@@ -1,6 +1,6 @@
 # Robust Circle Fitting in R
 
-Implementation and comparison of multiple circle fitting algorithms developed during doctoral research.
+Implementation and comparison of multiple circle fitting algorithms
 
 ## Methods
 - Nelder-Mead Optimization
